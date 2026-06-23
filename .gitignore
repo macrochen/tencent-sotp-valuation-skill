@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime data
+data/
+outputs/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Added by github-skill-publisher
+node_modules/
+*.egg-info/
+build/
+dist/
+.env
+venv/
